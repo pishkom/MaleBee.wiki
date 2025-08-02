@@ -1,1 +1,1 @@
-Welcome to the gayva.ru wiki!
+Welcome to the wiki!
